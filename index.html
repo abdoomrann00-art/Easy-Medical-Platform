@@ -4,361 +4,300 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+<meta name="description" content="Easy Medical Platform - Your complete medical learning hub.">
 <title>Easy Medical Platform | Medical Learning Hub</title>
 
 <style>
 :root {
-    --primary: #0879d9;
-    --navy: #09264b;
-    --cyan: #28c5df;
-    --background: #f3f7fc;
-    --surface: #ffffff;
-    --text: #17365d;
-    --muted: #71839b;
-    --shadow: 0 5px 22px rgba(15,55,100,.09);
+    --primary:#0879d9;
+    --navy:#09264b;
+    --cyan:#28c5df;
+    --background:#f3f7fc;
+    --surface:#ffffff;
+    --text:#17365d;
+    --muted:#71839b;
+    --shadow:0 5px 22px rgba(15,55,100,.09);
 }
 
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
-html {
-    scroll-behavior: smooth;
-}
+html { scroll-behavior:smooth; }
 
 body {
-    font-family: Arial, sans-serif;
-    background: var(--background);
-    color: var(--text);
-    transition: .3s;
+    font-family:Arial,sans-serif;
+    background:var(--background);
+    color:var(--text);
+    transition:.3s;
 }
 
 body.dark {
-    --background: #101c2d;
-    --surface: #1c2c42;
-    --text: #f0f5fc;
-    --muted: #b5c4d8;
-    --shadow: 0 5px 22px rgba(0,0,0,.2);
+    --background:#101c2d;
+    --surface:#1c2c42;
+    --text:#f0f5fc;
+    --muted:#b5c4d8;
+    --shadow:0 5px 22px rgba(0,0,0,.2);
 }
 
-/* HEADER */
-
 header {
-    background: var(--navy);
-    color: white;
-    padding: 18px 5%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 20px;
+    background:var(--navy);
+    color:white;
+    padding:18px 5%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:20px;
 }
 
 .logo {
-    font-size: 23px;
-    font-weight: bold;
+    font-size:23px;
+    font-weight:bold;
 }
 
-.logo span {
-    color: var(--cyan);
-}
+.logo span, footer span { color:var(--cyan); }
 
 nav {
-    display: flex;
-    gap: 20px;
-    align-items: center;
-    flex-wrap: wrap;
+    display:flex;
+    gap:20px;
+    align-items:center;
+    flex-wrap:wrap;
 }
 
 nav a {
-    color: white;
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: bold;
+    color:white;
+    text-decoration:none;
+    font-size:14px;
+    font-weight:bold;
 }
 
-nav a:hover {
-    color: var(--cyan);
-}
+nav a:hover { color:var(--cyan); }
 
 .theme-btn {
-    border: 1px solid #6385ac;
-    background: #173d69;
-    color: white;
-    border-radius: 30px;
-    padding: 9px 13px;
-    cursor: pointer;
+    border:1px solid #6385ac;
+    background:#173d69;
+    color:white;
+    border-radius:30px;
+    padding:9px 13px;
+    cursor:pointer;
 }
-
-/* HERO */
 
 .hero {
-    padding: 85px 7%;
-    background: linear-gradient(120deg,#d9efff,#9dcff1);
+    padding:85px 7%;
+    background:linear-gradient(120deg,#d9efff,#9dcff1);
 }
 
-.hero-content {
-    max-width: 750px;
-}
+.hero-content { max-width:750px; }
 
 .hero h1 {
-    font-size: clamp(35px,5vw,60px);
-    color: #09264b;
-    line-height: 1.2;
+    font-size:clamp(35px,5vw,60px);
+    color:#09264b;
+    line-height:1.2;
 }
 
-.hero h1 span {
-    color: #0879d9;
-}
+.hero h1 span { color:#0879d9; }
 
 .hero h2 {
-    font-size: 25px;
-    color: #174875;
-    margin: 18px 0;
+    font-size:25px;
+    color:#174875;
+    margin:18px 0;
 }
 
 .hero p {
-    font-size: 17px;
-    color: #365675;
-    line-height: 1.8;
-    margin-bottom: 25px;
+    font-size:17px;
+    color:#365675;
+    line-height:1.8;
+    margin-bottom:25px;
 }
 
 .search {
-    display: flex;
-    max-width: 600px;
-    background: white;
-    padding: 6px;
-    border-radius: 40px;
-    box-shadow: var(--shadow);
+    display:flex;
+    max-width:600px;
+    background:white;
+    padding:6px;
+    border-radius:40px;
+    box-shadow:var(--shadow);
 }
 
 .search input {
-    flex: 1;
-    min-width: 0;
-    border: none;
-    outline: none;
-    padding: 13px;
-    font-size: 15px;
+    flex:1;
+    min-width:0;
+    border:none;
+    outline:none;
+    padding:13px;
+    font-size:15px;
 }
 
 .search button {
-    border: none;
-    background: var(--primary);
-    color: white;
-    padding: 12px 24px;
-    border-radius: 30px;
-    cursor: pointer;
-    font-weight: bold;
+    border:none;
+    background:var(--primary);
+    color:white;
+    padding:12px 24px;
+    border-radius:30px;
+    cursor:pointer;
+    font-weight:bold;
 }
 
-/* QUICK ACCESS */
-
 .quick-access {
-    padding: 30px 5%;
-    display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(170px,1fr));
-    gap: 18px;
+    padding:30px 5%;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(170px,1fr));
+    gap:18px;
 }
 
 .quick-card {
-    background: var(--surface);
-    padding: 25px 15px;
-    border-radius: 16px;
-    text-align: center;
-    box-shadow: var(--shadow);
+    background:var(--surface);
+    padding:25px 15px;
+    border-radius:16px;
+    text-align:center;
+    box-shadow:var(--shadow);
 }
 
 .quick-card .icon {
-    font-size: 36px;
-    margin-bottom: 12px;
+    font-size:36px;
+    margin-bottom:12px;
 }
 
-.quick-card h3 {
-    margin-bottom: 9px;
-    font-size: 17px;
-}
+.quick-card h3 { margin-bottom:9px; font-size:17px; }
+.quick-card p { color:var(--muted); font-size:13px; }
 
-.quick-card p {
-    color: var(--muted);
-    font-size: 13px;
-}
-
-/* SECTIONS */
-
-.section {
-    padding: 45px 5%;
-}
+.section { padding:45px 5%; }
 
 .section-title {
-    text-align: center;
-    font-size: 32px;
-    margin-bottom: 12px;
+    text-align:center;
+    font-size:32px;
+    margin-bottom:12px;
 }
 
 .section-subtitle {
-    text-align: center;
-    color: var(--muted);
-    margin-bottom: 30px;
+    text-align:center;
+    color:var(--muted);
+    margin-bottom:30px;
 }
 
-/* DEPARTMENTS */
-
 .departments {
-    display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(190px,1fr));
-    gap: 20px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+    gap:20px;
 }
 
 .department {
-    background: var(--surface);
-    border-radius: 17px;
-    overflow: hidden;
-    box-shadow: var(--shadow);
-    text-align: center;
-    transition: .25s;
+    background:var(--surface);
+    border-radius:17px;
+    overflow:hidden;
+    box-shadow:var(--shadow);
+    text-align:center;
+    transition:.25s;
 }
 
 .department:hover {
-    transform: translateY(-6px);
+    transform:translateY(-6px);
+    box-shadow:0 10px 28px rgba(15,55,100,.16);
+}
+
+.department-link {
+    display:block;
+    color:inherit;
+    text-decoration:none;
+    height:100%;
 }
 
 .department-icon {
-    padding: 28px 10px;
-    font-size: 45px;
-    background: linear-gradient(135deg,#0879d9,#29b9d7);
+    padding:28px 10px;
+    font-size:45px;
+    background:linear-gradient(135deg,#0879d9,#29b9d7);
 }
 
 .department:nth-child(3n+2) .department-icon {
-    background: linear-gradient(135deg,#087c91,#20b9a6);
+    background:linear-gradient(135deg,#087c91,#20b9a6);
 }
 
 .department:nth-child(3n) .department-icon {
-    background: linear-gradient(135deg,#7851bb,#b17add);
+    background:linear-gradient(135deg,#7851bb,#b17add);
 }
 
-.department-info {
-    padding: 19px 10px;
-}
+.department-info { padding:19px 10px; }
 
 .department-info h3 {
-    font-size: 16px;
-    margin-bottom: 10px;
+    font-size:16px;
+    margin-bottom:10px;
 }
 
-.department-info a {
-    display: inline-block;
-    color: var(--primary);
-    text-decoration: none;
-    font-weight: bold;
-    font-size: 14px;
+.department-info span {
+    display:inline-block;
+    color:var(--primary);
+    font-weight:bold;
+    font-size:14px;
 }
 
 .no-result {
-    display: none;
-    text-align: center;
-    padding: 25px;
-    color: var(--muted);
+    display:none;
+    text-align:center;
+    padding:25px;
+    color:var(--muted);
 }
-
-/* BANNER */
 
 .banner {
-    margin: 20px 5% 45px;
-    padding: 45px 20px;
-    text-align: center;
-    background: linear-gradient(120deg,#09264b,#0879d9);
-    color: white;
-    border-radius: 20px;
+    margin:20px 5% 45px;
+    padding:45px 20px;
+    text-align:center;
+    background:linear-gradient(120deg,#09264b,#0879d9);
+    color:white;
+    border-radius:20px;
 }
 
-.banner h2 {
-    margin-bottom: 15px;
-    font-size: 29px;
-}
-
-.banner p {
-    margin-bottom: 22px;
-}
+.banner h2 { margin-bottom:15px; font-size:29px; }
+.banner p { margin-bottom:22px; }
 
 .banner a {
-    display: inline-block;
-    background: white;
-    color: #09264b;
-    padding: 13px 28px;
-    text-decoration: none;
-    border-radius: 30px;
-    font-weight: bold;
+    display:inline-block;
+    background:white;
+    color:#09264b;
+    padding:13px 28px;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
 }
 
-/* ABOUT */
-
 .about {
-    text-align: center;
-    padding: 30px 8% 55px;
+    text-align:center;
+    padding:30px 8% 55px;
 }
 
 .about p {
-    line-height: 1.9;
-    color: var(--muted);
-    max-width: 800px;
-    margin: auto;
+    line-height:1.9;
+    color:var(--muted);
+    max-width:800px;
+    margin:auto;
 }
-
-/* FOOTER */
 
 footer {
-    background: var(--navy);
-    color: white;
-    padding: 35px 15px;
-    text-align: center;
-    line-height: 2;
+    background:var(--navy);
+    color:white;
+    padding:35px 15px;
+    text-align:center;
+    line-height:2;
 }
 
-footer span {
-    color: var(--cyan);
-}
-
-footer p {
-    font-size: 14px;
-}
-
-/* MOBILE */
+footer p { font-size:14px; }
 
 @media(max-width:650px) {
-
     header {
-        justify-content: center;
-        text-align: center;
+        justify-content:center;
+        text-align:center;
     }
-
     nav {
-        justify-content: center;
-        gap: 13px;
+        justify-content:center;
+        gap:13px;
     }
-
-    nav a {
-        font-size: 12px;
-    }
-
-    .hero {
-        padding: 55px 6%;
-    }
-
-    .hero h2 {
-        font-size: 21px;
-    }
-
-    .section-title {
-        font-size: 26px;
-    }
-
-    .search button {
-        padding: 10px 15px;
-    }
+    nav a { font-size:12px; }
+    .hero { padding:55px 6%; }
+    .hero h2 { font-size:21px; }
+    .section-title { font-size:26px; }
+    .search button { padding:10px 15px; }
 }
 </style>
 </head>
@@ -366,37 +305,22 @@ footer p {
 <body>
 
 <header>
-
-    <div class="logo">
-        ⚕ Easy <span>Medical</span> Platform
-    </div>
+    <div class="logo">⚕ Easy <span>Medical</span> Platform</div>
 
     <nav>
-        <a href="#">Home</a>
+        <a href="index.html">Home</a>
         <a href="#departments">Departments</a>
         <a href="#cases">Clinical Cases</a>
         <a href="#mcq">MCQ Bank</a>
         <a href="#protocols">Protocols</a>
-
-        <button class="theme-btn" onclick="toggleTheme()">
-            🌙
-        </button>
+        <button class="theme-btn" onclick="toggleTheme()">🌙</button>
     </nav>
-
 </header>
 
-<!-- HERO -->
-
 <section class="hero">
-
     <div class="hero-content">
-
-        <h1>
-            Easy <span>Medical</span> Platform
-        </h1>
-
+        <h1>Easy <span>Medical</span> Platform</h1>
         <h2>Your Complete Medical Learning Hub</h2>
-
         <p>
             Study Medicine. Explore Clinical Cases.
             Prepare for Exams.
@@ -405,28 +329,15 @@ footer p {
         </p>
 
         <div class="search">
-
-            <input
-                type="search"
-                id="searchInput"
-                placeholder="Search medical departments..."
-            >
-
-            <button onclick="searchDepartments()">
-                Search
-            </button>
-
+            <input type="search" id="searchInput"
+            placeholder="Search medical departments...">
+            <button onclick="searchDepartments()">Search</button>
         </div>
-
     </div>
-
 </section>
 
-<!-- QUICK ACCESS -->
-
 <section class="quick-access">
-
-    <div class="quick-card" id="lessons">
+    <div class="quick-card">
         <div class="icon">📚</div>
         <h3>Medical Lessons</h3>
         <p>Medical Knowledge</p>
@@ -450,144 +361,167 @@ footer p {
         <p>Clinical Guidelines</p>
     </div>
 
-    <div class="quick-card" id="resources">
+    <div class="quick-card">
         <div class="icon">📋</div>
         <h3>Medical Resources</h3>
         <p>Medical Sheets</p>
     </div>
-
 </section>
 
-<!-- DEPARTMENTS -->
-
 <section class="section" id="departments">
-
     <h2 class="section-title">Medical Departments</h2>
-
-    <p class="section-subtitle">
-        Explore Our Medical Specialties
-    </p>
+    <p class="section-subtitle">Explore Our Medical Specialties</p>
 
     <div class="departments" id="departmentList">
 
         <div class="department">
-            <div class="department-icon">🩺</div>
-            <div class="department-info">
-                <h3>Internal Medicine</h3>
-                <a href="#">Explore →</a>
-            </div>
+            <a class="department-link" href="internal-medicine.html">
+                <div class="department-icon">🩺</div>
+                <div class="department-info">
+                    <h3>Internal Medicine</h3>
+                    <span>Explore →</span>
+                </div>
+            </a>
         </div>
 
         <div class="department">
-            <div class="department-icon">⚕️</div>
-            <div class="department-info">
-                <h3>General Surgery</h3>
-                <a href="#">Explore →</a>
-            </div>
+            <a class="department-link" href="#">
+                <div class="department-icon">⚕️</div>
+                <div class="department-info">
+                    <h3>General Surgery</h3>
+                    <span>Explore →</span>
+                </div>
+            </a>
         </div>
 
         <div class="department">
-            <div class="department-icon">👶</div>
-            <div class="department-info">
-                <h3>Pediatrics</h3>
-                <a href="#">Explore →</a>
-            </div>
+            <a class="department-link" href="#">
+                <div class="department-icon">👶</div>
+                <div class="department-info">
+                    <h3>Pediatrics</h3>
+                    <span>Explore →</span>
+                </div>
+            </a>
         </div>
 
         <div class="department">
-            <div class="department-icon">🤰</div>
-            <div class="department-info">
-                <h3>Obstetrics & Gynecology</h3>
-                <a href="#">Explore →</a>
-            </div>
+            <a class="department-link" href="#">
+                <div class="department-icon">🤰</div>
+                <div class="department-info">
+                    <h3>Obstetrics & Gynecology</h3>
+                    <span>Explore →</span>
+                </div>
+            </a>
         </div>
 
         <div class="department">
-            <div class="department-icon">❤️</div>
-            <div class="department-info">
-                <h3>Cardiology</h3>
-                <a href="#">Explore →</a>
-            </div>
+            <a class="department-link" href="#">
+                <div class="department-icon">❤️</div>
+                <div class="department-info">
+                    <h3>Cardiology</h3>
+                    <span>Explore →</span>
+                </div>
+            </a>
         </div>
 
         <div class="department">
-            <div class="department-icon">🧠</div>
-            <div class="department-info">
-                <h3>Neurology</h3>
-                <a href="#">Explore →</a>
-            </div>
+            <a class="department-link" href="#">
+                <div class="department-icon">🧠</div>
+                <div class="department-info">
+                    <h3>Neurology</h3>
+                    <span>Explore →</span>
+                </div>
+            </a>
         </div>
 
         <div class="department">
-            <div class="department-icon">🧴</div>
-            <div class="department-info">
-                <h3>Dermatology</h3>
-                <a href="#">Explore →</a>
-            </div>
+            <a class="department-link" href="#">
+                <div class="department-icon">🧴</div>
+                <div class="department-info">
+                    <h3>Dermatology</h3>
+                    <span>Explore →</span>
+                </div>
+            </a>
         </div>
 
         <div class="department">
-            <div class="department-icon">👁️</div>
-            <div class="department-info">
-                <h3>Ophthalmology</h3>
-                <a href="#">Explore →</a>
-            </div>
+            <a class="department-link" href="#">
+                <div class="department-icon">👁️</div>
+                <div class="department-info">
+                    <h3>Ophthalmology</h3>
+                    <span>Explore →</span>
+                </div>
+            </a>
         </div>
 
         <div class="department">
-            <div class="department-icon">👂</div>
-            <div class="department-info">
-                <h3>ENT</h3>
-                <a href="#">Explore →</a>
-            </div>
+            <a class="department-link" href="#">
+                <div class="department-icon">👂</div>
+                <div class="department-info">
+                    <h3>ENT</h3>
+                    <span>Explore →</span>
+                </div>
+            </a>
         </div>
 
         <div class="department">
-            <div class="department-icon">🦴</div>
-            <div class="department-info">
-                <h3>Orthopedics</h3>
-                <a href="#">Explore →</a>
-            </div>
+            <a class="department-link" href="#">
+                <div class="department-icon">🦴</div>
+                <div class="department-info">
+                    <h3>Orthopedics</h3>
+                    <span>Explore →</span>
+                </div>
+            </a>
         </div>
 
         <div class="department">
-            <div class="department-icon">🩻</div>
-            <div class="department-info">
-                <h3>Urology</h3>
-                <a href="#">Explore →</a>
-            </div>
+            <a class="department-link" href="#">
+                <div class="department-icon">🩻</div>
+                <div class="department-info">
+                    <h3>Urology</h3>
+                    <span>Explore →</span>
+                </div>
+            </a>
         </div>
 
         <div class="department">
-            <div class="department-icon">🫁</div>
-            <div class="department-info">
-                <h3>Respiratory Medicine</h3>
-                <a href="#">Explore →</a>
-            </div>
+            <a class="department-link" href="#">
+                <div class="department-icon">🫁</div>
+                <div class="department-info">
+                    <h3>Respiratory Medicine</h3>
+                    <span>Explore →</span>
+                </div>
+            </a>
         </div>
 
         <div class="department">
-            <div class="department-icon">🚨</div>
-            <div class="department-info">
-                <h3>Emergency Medicine</h3>
-                <a href="#">Explore →</a>
-            </div>
+            <a class="department-link" href="#">
+                <div class="department-icon">🚨</div>
+                <div class="department-info">
+                    <h3>Emergency Medicine</h3>
+                    <span>Explore →</span>
+                </div>
+            </a>
         </div>
 
         <div class="department">
-            <div class="department-icon">🔬</div>
-            <div class="department-info">
-                <h3>Radiology</h3>
-                <a href="#">Explore →</a>
-            </div>
+            <a class="department-link" href="#">
+                <div class="department-icon">🔬</div>
+                <div class="department-info">
+                    <h3>Radiology</h3>
+                    <span>Explore →</span>
+                </div>
+            </a>
         </div>
 
         <div class="department">
-            <div class="department-icon">🧪</div>
-            <div class="department-info">
-                <h3>Nephrology</h3>
-                <a href="#">Explore →</a>
-            </div>
+            <a class="department-link" href="#">
+                <div class="department-icon">🧪</div>
+                <div class="department-info">
+                    <h3>Nephrology</h3>
+                    <span>Explore →</span>
+                </div>
+            </a>
         </div>
 
     </div>
@@ -595,88 +529,51 @@ footer p {
     <p class="no-result" id="noResult">
         No matching department found.
     </p>
-
 </section>
-
-<!-- CALL TO ACTION -->
 
 <section class="banner">
-
     <h2>Start Your Medical Learning Journey</h2>
-
-    <p>
-        Build Your Knowledge. Improve Your Clinical Skills.
-    </p>
-
+    <p>Build Your Knowledge. Improve Your Clinical Skills.</p>
     <a href="#departments">Explore Departments →</a>
-
 </section>
-
-<!-- ABOUT -->
 
 <section class="about">
-
     <h2 class="section-title">About Easy Medical Platform</h2>
-
     <p>
-        Easy Medical Platform is an educational platform
-        designed to help medical students and healthcare
-        learners improve their knowledge through medical
-        lessons, clinical cases, MCQs, and clinical resources.
+        Easy Medical Platform is an educational platform designed
+        to help medical students and healthcare learners improve
+        their knowledge through medical lessons, clinical cases,
+        MCQs, and clinical resources.
     </p>
-
 </section>
 
-<!-- FOOTER -->
-
 <footer>
-
-    <h2>
-        Easy <span>Medical</span> Platform
-    </h2>
-
+    <h2>Easy <span>Medical</span> Platform</h2>
     <p>Learn • Practice • Excel</p>
-
     <p>Medical Knowledge for a Healthier World ❤️</p>
-
     <p>© 2026 Easy Medical Platform</p>
-
 </footer>
 
 <script>
-
 function toggleTheme() {
-
     document.body.classList.toggle("dark");
 
     const button = document.querySelector(".theme-btn");
-
     button.textContent =
-        document.body.classList.contains("dark")
-        ? "☀️"
-        : "🌙";
-
+        document.body.classList.contains("dark") ? "☀️" : "🌙";
 }
 
 function searchDepartments() {
-
-    const query = document
-        .getElementById("searchInput")
+    const query = document.getElementById("searchInput")
         .value.toLowerCase().trim();
 
     const cards = document.querySelectorAll(".department");
-
     let found = false;
 
     cards.forEach(card => {
-
-        const match =
-            card.textContent.toLowerCase().includes(query);
-
+        const match = card.textContent.toLowerCase().includes(query);
         card.style.display = match ? "" : "none";
-
-        if(match) found = true;
-
+        if (match) found = true;
     });
 
     document.getElementById("noResult").style.display =
@@ -684,18 +581,12 @@ function searchDepartments() {
 
     document.getElementById("departments")
         .scrollIntoView({behavior:"smooth"});
-
 }
 
 document.getElementById("searchInput")
 .addEventListener("keydown", function(event) {
-
-    if(event.key === "Enter") {
-        searchDepartments();
-    }
-
+    if (event.key === "Enter") searchDepartments();
 });
-
 </script>
 
 </body>
