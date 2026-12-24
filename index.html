@@ -1,0 +1,319 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Easy Medical Platform</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f8ff;
+    color: #092b59;
+}
+
+header {
+    background: #062957;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #38c8ed;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    padding: 85px 6%;
+    background: linear-gradient(120deg, #dceeff, #a9d9f5);
+    text-align: left;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 55px);
+    margin-bottom: 18px;
+}
+
+.hero h1 span {
+    color: #0879cf;
+}
+
+.hero p {
+    font-size: 19px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #0879cf;
+    color: white;
+    padding: 15px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 18px;
+    padding: 35px 5%;
+}
+
+.feature {
+    background: white;
+    padding: 28px 15px;
+    text-align: center;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px #cbd9e9;
+}
+
+.feature .icon {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.feature h3 {
+    margin-bottom: 10px;
+}
+
+.section {
+    padding: 40px 5%;
+}
+
+.section h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.departments {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 20px;
+}
+
+.department {
+    background: #0b3569;
+    color: white;
+    padding: 35px 15px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.department:hover {
+    transform: translateY(-6px);
+    background: #0879cf;
+}
+
+.department .icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.department h3 {
+    margin-bottom: 8px;
+}
+
+.department p {
+    color: #d4eaff;
+}
+
+.about {
+    margin: 35px 5%;
+    padding: 40px 20px;
+    background: #e2efff;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.about h2 {
+    margin-bottom: 20px;
+}
+
+.about p {
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+footer {
+    background: #062957;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 14px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 55px 6%;
+    }
+
+    .section h2 {
+        font-size: 26px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        Easy <span>Medical</span> Platform
+    </div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#departments">Departments</a>
+        <a href="#cases">Clinical Cases</a>
+        <a href="#mcq">MCQ</a>
+        <a href="#protocols">Protocols</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Easy <span>Medical</span> Platform</h1>
+    <h2>Your Complete Medical Learning Hub</h2>
+    <p>
+        Study Medicine • Explore Clinical Cases • Prepare for Exams
+        <br>
+        Learn Medicine. Improve Your Clinical Skills.
+    </p>
+    <a href="#departments" class="btn">Start Learning →</a>
+</section>
+
+<section class="features">
+
+    <div class="feature">
+        <div class="icon">📚</div>
+        <h3>Medical Lessons</h3>
+        <p>In-depth Explanations</p>
+    </div>
+
+    <div class="feature">
+        <div class="icon">🩺</div>
+        <h3>Clinical Cases</h3>
+        <p>Real-Life Scenarios</p>
+    </div>
+
+    <div class="feature">
+        <div class="icon">☑️</div>
+        <h3>MCQ Bank</h3>
+        <p>Exam-Style Questions</p>
+    </div>
+
+    <div class="feature">
+        <div class="icon">🚑</div>
+        <h3>ER & ICU Protocols</h3>
+        <p>Step-by-Step Guides</p>
+    </div>
+
+    <div class="feature">
+        <div class="icon">📋</div>
+        <h3>Medical Resources</h3>
+        <p>Useful Sheets & Tables</p>
+    </div>
+
+</section>
+
+<section class="section" id="departments">
+    <h2>Medical Departments</h2>
+
+    <div class="departments">
+
+        <div class="department">
+            <div class="icon">🩺</div>
+            <h3>Internal Medicine</h3>
+            <p>الباطنة</p>
+        </div>
+
+        <div class="department">
+            <div class="icon">⚕️</div>
+            <h3>General Surgery</h3>
+            <p>الجراحة</p>
+        </div>
+
+        <div class="department">
+            <div class="icon">👶</div>
+            <h3>Pediatrics</h3>
+            <p>الأطفال</p>
+        </div>
+
+        <div class="department">
+            <div class="icon">🤰</div>
+            <h3>Obstetrics & Gynecology</h3>
+            <p>النساء والتوليد</p>
+        </div>
+
+        <div class="department">
+            <div class="icon">🫁</div>
+            <h3>Respiratory Medicine</h3>
+            <p>أمراض الصدر</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>Why Choose Us?</h2>
+    <p>
+        Expert Medical Content • Easy Learning • Free Access
+        <br>
+        Your Journey Towards Better Medical Knowledge Starts Here.
+    </p>
+</section>
+
+<footer>
+    <h3>Easy Medical Platform</h3>
+    <p>Learn Today. Be a Better Doctor Tomorrow.</p>
+    <p>© 2026 Easy Medical Platform</p>
+</footer>
+
+</body>
+</html>
