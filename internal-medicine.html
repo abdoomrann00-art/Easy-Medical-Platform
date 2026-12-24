@@ -4,223 +4,210 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Internal Medicine educational resources, lectures, clinical cases and MCQs.">
 <title>Internal Medicine | Easy Medical Platform</title>
 
 <style>
 :root {
-    --primary:#0879d9;
-    --navy:#09264b;
-    --cyan:#28c5df;
-    --background:#f3f7fc;
-    --surface:#ffffff;
-    --text:#17365d;
-    --muted:#71839b;
-    --shadow:0 5px 22px rgba(15,55,100,.09);
+    --primary: #0879d9;
+    --navy: #102b46;
+    --bg: #f4f8fc;
+    --card: #ffffff;
+    --text: #24364b;
+    --muted: #718096;
+    --border: #e3ebf3;
 }
 
-* {margin:0;padding:0;box-sizing:border-box;}
-html {scroll-behavior:smooth;}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
 body {
-    font-family:Arial,sans-serif;
-    background:var(--background);
-    color:var(--text);
-    transition:.3s;
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    transition: .3s;
 }
 
 body.dark {
-    --background:#101c2d;
-    --surface:#1c2c42;
-    --text:#f0f5fc;
-    --muted:#b5c4d8;
-    --shadow:0 5px 22px rgba(0,0,0,.2);
+    --bg: #101b2a;
+    --card: #1b2a3c;
+    --text: #edf4fc;
+    --muted: #a9b8c9;
+    --border: #304156;
+    --navy: #dcecff;
 }
 
 header {
-    background:var(--navy);
-    color:white;
-    padding:20px 6%;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    flex-wrap:wrap;
-    gap:15px;
+    background: var(--card);
+    border-bottom: 1px solid var(--border);
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
-.logo {font-size:22px;font-weight:bold;}
-.logo span {color:var(--cyan);}
-
-.header-actions {
-    display:flex;
-    gap:12px;
-    align-items:center;
+.logo {
+    color: var(--primary);
+    font-size: 22px;
+    font-weight: bold;
 }
 
-.header-actions a,
-.theme-btn {
-    color:white;
-    text-decoration:none;
-    background:#173d69;
-    border:1px solid #6385ac;
-    padding:10px 15px;
-    border-radius:25px;
-    font-weight:bold;
-    cursor:pointer;
+nav {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+nav a {
+    color: var(--text);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 15px;
+    background: var(--primary);
+    color: white;
+}
+
+.container {
+    width: 86%;
+    max-width: 1200px;
+    margin: auto;
 }
 
 .hero {
-    padding:75px 7%;
-    background:linear-gradient(120deg,#d9efff,#9dcff1);
+    background: linear-gradient(120deg, #0879d9, #102b46);
+    color: white;
+    padding: 65px 8%;
+    border-radius: 0 0 25px 25px;
 }
 
 .hero h1 {
-    color:#09264b;
-    font-size:clamp(35px,5vw,55px);
-    margin-bottom:15px;
+    font-size: 38px;
+    margin-bottom: 15px;
 }
 
-.hero h1 span {color:#0879d9;}
-
 .hero p {
-    color:#365675;
-    font-size:17px;
-    line-height:1.8;
-    max-width:700px;
+    max-width: 650px;
+    line-height: 1.7;
+    font-size: 17px;
 }
 
 .search-box {
-    margin-top:25px;
-    display:flex;
-    max-width:550px;
-    background:white;
-    padding:6px;
-    border-radius:35px;
+    margin-top: 25px;
+    max-width: 600px;
 }
 
 .search-box input {
-    flex:1;
-    min-width:0;
-    border:0;
-    outline:0;
-    padding:12px;
-    font-size:15px;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
 }
 
-.search-box button {
-    background:var(--primary);
-    color:white;
-    border:0;
-    padding:12px 22px;
-    border-radius:25px;
-    cursor:pointer;
+section {
+    padding: 45px 0;
 }
-
-.container {padding:45px 6%;}
 
 .section-title {
-    font-size:29px;
-    margin-bottom:12px;
-    text-align:center;
+    margin-bottom: 25px;
 }
 
-.section-subtitle {
-    text-align:center;
-    color:var(--muted);
-    margin-bottom:30px;
+.section-title h2 {
+    color: var(--navy);
+    font-size: 27px;
+    margin-bottom: 8px;
 }
 
-.specialties,
-.resource-grid {
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
-    gap:20px;
+.section-title p {
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
 }
 
 .card {
-    background:var(--surface);
-    border-radius:16px;
-    padding:24px;
-    box-shadow:var(--shadow);
-    transition:.25s;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px;
+    transition: .25s;
 }
 
-.card:hover {transform:translateY(-5px);}
-
-.specialty-card {
-    text-align:center;
-    border-bottom:4px solid var(--primary);
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,.08);
+    border-color: var(--primary);
 }
 
-.specialty-card .icon {
-    font-size:40px;
-    margin-bottom:14px;
+.card .icon {
+    font-size: 32px;
+    margin-bottom: 15px;
 }
 
 .card h3 {
-    margin-bottom:12px;
-    color:var(--primary);
+    color: var(--navy);
+    margin-bottom: 10px;
+    font-size: 19px;
 }
 
 .card p {
-    color:var(--muted);
-    line-height:1.6;
-    font-size:14px;
+    color: var(--muted);
+    line-height: 1.6;
+    font-size: 14px;
 }
 
-.resource-card .icon {
-    font-size:35px;
-    margin-bottom:15px;
+.card a {
+    display: inline-block;
+    margin-top: 18px;
+    color: var(--primary);
+    font-weight: bold;
+    text-decoration: none;
 }
 
-.resource-card a {
-    display:inline-block;
-    margin-top:17px;
-    color:var(--primary);
-    font-weight:bold;
-    text-decoration:none;
+.resource-card {
+    border-left: 4px solid var(--primary);
 }
-
-.resource-card a:hover {text-decoration:underline;}
-
-.section-heading {
-    font-size:25px;
-    margin-bottom:25px;
-}
-
-.info-banner {
-    margin:10px 6% 45px;
-    padding:35px 25px;
-    border-radius:18px;
-    background:linear-gradient(120deg,#09264b,#0879d9);
-    color:white;
-    text-align:center;
-}
-
-.info-banner h2 {margin-bottom:12px;}
 
 footer {
-    background:var(--navy);
-    color:white;
-    padding:30px 15px;
-    text-align:center;
-    line-height:2;
+    text-align: center;
+    padding: 30px 15px;
+    background: var(--navy);
+    color: white;
+    margin-top: 30px;
 }
 
-footer span {color:var(--cyan);}
-
-.no-result {
-    display:none;
-    text-align:center;
-    padding:20px;
-    color:var(--muted);
+.hidden {
+    display: none !important;
 }
 
 @media(max-width:600px) {
-    header {justify-content:center;}
-    .hero {padding:50px 6%;}
-    .container {padding:35px 5%;}
-    .section-title {font-size:25px;}
+    .container {
+        width: 90%;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    nav {
+        gap: 12px;
+        font-size: 13px;
+    }
 }
 </style>
 </head>
@@ -228,244 +215,198 @@ footer span {color:var(--cyan);}
 <body>
 
 <header>
-    <div class="logo">⚕ Easy <span>Medical</span> Platform</div>
+    <div class="logo">Easy Medical Platform</div>
 
-    <div class="header-actions">
-        <a href="index.html">← Home</a>
-        <button class="theme-btn" onclick="toggleTheme()">🌙</button>
-    </div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="#specialists">Specialists</a>
+        <a href="#resources">Resources</a>
+        <button onclick="toggleDarkMode()">🌙</button>
+    </nav>
 </header>
 
-<section class="hero">
-    <h1>Internal <span>Medicine</span></h1>
+<div class="hero">
+    <div class="container">
+        <h1>Internal Medicine</h1>
+        <p>
+            Your learning hub for Internal Medicine.
+            Explore medical specialties, clinical cases,
+            lectures, investigations and evidence-based
+            clinical resources.
+        </p>
 
-    <p>
-        Your comprehensive learning center for Internal Medicine.
-        Explore medical specialties, structured lectures,
-        clinical cases, examination questions and practical protocols.
-    </p>
-
-    <div class="search-box">
-        <input type="search" id="searchInput"
-        placeholder="Search medical topics...">
-        <button onclick="searchContent()">Search</button>
+        <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search specialties and learning resources..."
+                onkeyup="searchCards()"
+            >
+        </div>
     </div>
-</section>
+</div>
 
-<!-- SPECIALTIES -->
+<main class="container">
 
-<section class="container">
-    <h2 class="section-title">Medical Specialties</h2>
-    <p class="section-subtitle">
-        Explore the main branches of Internal Medicine
-    </p>
+    <!-- MEDICAL SPECIALISTS -->
 
-    <div class="specialties searchable">
+    <section id="specialists">
 
-        <div class="card specialty-card">
-            <div class="icon">❤️</div>
-            <h3>Cardiology</h3>
-            <p>Heart diseases and cardiovascular medicine.</p>
+        <div class="section-title">
+            <h2>Medical Specialists</h2>
+            <p>Explore the main subspecialties of Internal Medicine.</p>
         </div>
 
-        <div class="card specialty-card">
-            <div class="icon">🍽️</div>
-            <h3>Gastroenterology</h3>
-            <p>Digestive system and liver disorders.</p>
+        <div class="grid">
+
+            <div class="card searchable">
+                <div class="icon">❤️</div>
+                <h3>Cardiology</h3>
+                <p>Heart diseases, ECG interpretation, hypertension and cardiac emergencies.</p>
+                <a href="#coming-soon">Explore →</a>
+            </div>
+
+            <div class="card searchable">
+                <div class="icon">🩺</div>
+                <h3>Gastroenterology</h3>
+                <p>Gastrointestinal diseases, liver disorders and digestive system cases.</p>
+                <a href="#coming-soon">Explore →</a>
+            </div>
+
+            <div class="card searchable">
+                <div class="icon">🫘</div>
+                <h3>Nephrology</h3>
+                <p>Kidney diseases, AKI, CKD, electrolytes and dialysis.</p>
+                <a href="#coming-soon">Explore →</a>
+            </div>
+
+            <div class="card searchable">
+                <div class="icon">🩸</div>
+                <h3>Hematology</h3>
+                <p>Anemia, leukemia, coagulation disorders and blood diseases.</p>
+                <a href="#coming-soon">Explore →</a>
+            </div>
+
+            <div class="card searchable">
+                <div class="icon">🫁</div>
+                <h3>Respiratory Medicine</h3>
+                <p>Asthma, COPD, pneumonia and respiratory failure.</p>
+                <a href="#coming-soon">Explore →</a>
+            </div>
+
+            <div class="card searchable">
+                <div class="icon">🧬</div>
+                <h3>Endocrinology</h3>
+                <p>Diabetes, thyroid diseases and hormonal disorders.</p>
+                <a href="#coming-soon">Explore →</a>
+            </div>
+
+            <div class="card searchable">
+                <div class="icon">🦴</div>
+                <h3>Rheumatology</h3>
+                <p>Autoimmune diseases, arthritis and connective tissue disorders.</p>
+                <a href="#coming-soon">Explore →</a>
+            </div>
+
+            <div class="card searchable">
+                <div class="icon">🧠</div>
+                <h3>Neurology</h3>
+                <p>Stroke, epilepsy, headache and neurological disorders.</p>
+                <a href="#coming-soon">Explore →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- LEARNING RESOURCES -->
+
+    <section id="resources">
+
+        <div class="section-title">
+            <h2>Learning Resources</h2>
+            <p>Everything you need for medical learning and clinical practice.</p>
         </div>
 
-        <div class="card specialty-card">
-            <div class="icon">🧪</div>
-            <h3>Nephrology</h3>
-            <p>Kidney diseases and electrolyte disorders.</p>
+        <div class="grid">
+
+            <div class="card resource-card searchable">
+                <div class="icon">📚</div>
+                <h3>Medical Lectures</h3>
+                <p>Organized lectures covering important medical topics.</p>
+                <a href="#coming-soon">Open Lectures →</a>
+            </div>
+
+            <div class="card resource-card searchable">
+                <div class="icon">📋</div>
+                <h3>Clinical Cases</h3>
+                <p>Practical clinical scenarios and medical case discussions.</p>
+                <a href="#coming-soon">Explore Cases →</a>
+            </div>
+
+            <div class="card resource-card searchable">
+                <div class="icon">❓</div>
+                <h3>MCQ Bank</h3>
+                <p>Medical questions with answers and explanations.</p>
+                <a href="#coming-soon">Practice MCQs →</a>
+            </div>
+
+            <div class="card resource-card searchable">
+                <div class="icon">🚑</div>
+                <h3>ER & ICU Protocols</h3>
+                <p>Emergency approaches and intensive care protocols.</p>
+                <a href="#coming-soon">View Protocols →</a>
+            </div>
+
+            <div class="card resource-card searchable">
+                <div class="icon">🔬</div>
+                <h3>Investigations</h3>
+                <p>Laboratory tests, ECG, imaging and interpretation.</p>
+                <a href="#coming-soon">Explore →</a>
+            </div>
+
+            <div class="card resource-card searchable">
+                <div class="icon">📊</div>
+                <h3>Normal Values</h3>
+                <p>Important normal laboratory and clinical reference values.</p>
+                <a href="#coming-soon">View Values →</a>
+            </div>
+
         </div>
+    </section>
 
-        <div class="card specialty-card">
-            <div class="icon">🩸</div>
-            <h3>Hematology</h3>
-            <p>Blood disorders and coagulation diseases.</p>
+    <section id="coming-soon">
+        <div class="card">
+            <h2>More Medical Content Coming Soon</h2>
+            <p>We are working on adding detailed lessons, clinical cases and interactive learning materials.</p>
         </div>
+    </section>
 
-        <div class="card specialty-card">
-            <div class="icon">🫁</div>
-            <h3>Respiratory Medicine</h3>
-            <p>Lung diseases and respiratory conditions.</p>
-        </div>
-
-        <div class="card specialty-card">
-            <div class="icon">🧬</div>
-            <h3>Endocrinology</h3>
-            <p>Diabetes and hormonal disorders.</p>
-        </div>
-
-        <div class="card specialty-card">
-            <div class="icon">🦴</div>
-            <h3>Rheumatology</h3>
-            <p>Autoimmune and musculoskeletal diseases.</p>
-        </div>
-
-        <div class="card specialty-card">
-            <div class="icon">🧠</div>
-            <h3>Neurology</h3>
-            <p>Neurological disorders and clinical assessment.</p>
-        </div>
-
-    </div>
-</section>
-
-<!-- LEARNING RESOURCES -->
-
-<section class="container">
-    <h2 class="section-title">Learning Resources</h2>
-    <p class="section-subtitle">
-        Build your knowledge and improve your clinical skills
-    </p>
-
-    <div class="resource-grid searchable">
-
-        <div class="card resource-card">
-            <div class="icon">📚</div>
-            <h3>Medical Lectures</h3>
-            <p>Structured medical topics and comprehensive explanations.</p>
-            <a href="#lectures">Explore Lectures →</a>
-        </div>
-
-        <div class="card resource-card">
-            <div class="icon">🩺</div>
-            <h3>Clinical Cases</h3>
-            <p>Practice history taking, examination and diagnosis.</p>
-            <a href="#cases">Explore Cases →</a>
-        </div>
-
-        <div class="card resource-card">
-            <div class="icon">📝</div>
-            <h3>MCQ Bank</h3>
-            <p>Test your knowledge with examination-style questions.</p>
-            <a href="#mcqs">Start MCQs →</a>
-        </div>
-
-        <div class="card resource-card">
-            <div class="icon">🚑</div>
-            <h3>ER & ICU Protocols</h3>
-            <p>Structured approaches to emergency medical conditions.</p>
-            <a href="#protocols">View Protocols →</a>
-        </div>
-
-        <div class="card resource-card">
-            <div class="icon">🔬</div>
-            <h3>Investigations</h3>
-            <p>Laboratory investigations and clinical interpretation.</p>
-            <a href="#investigations">Explore Tests →</a>
-        </div>
-
-        <div class="card resource-card">
-            <div class="icon">📊</div>
-            <h3>Normal Values</h3>
-            <p>Important laboratory reference values for clinical practice.</p>
-            <a href="#normal-values">View Values →</a>
-        </div>
-
-    </div>
-</section>
-
-<!-- CONTENT SECTIONS -->
-
-<section class="container" id="lectures">
-    <h2 class="section-heading">📚 Medical Lectures</h2>
-    <div class="card">
-        <h3>Coming Soon</h3>
-        <p>Organized medical lectures will be added here.</p>
-    </div>
-</section>
-
-<section class="container" id="cases">
-    <h2 class="section-heading">🩺 Clinical Cases</h2>
-    <div class="card">
-        <h3>Coming Soon</h3>
-        <p>Clinical scenarios and case discussions will be available here.</p>
-    </div>
-</section>
-
-<section class="container" id="mcqs">
-    <h2 class="section-heading">📝 MCQ Bank</h2>
-    <div class="card">
-        <h3>Coming Soon</h3>
-        <p>Medical examination questions and answers will be added here.</p>
-    </div>
-</section>
-
-<section class="container" id="protocols">
-    <h2 class="section-heading">🚑 ER & ICU Protocols</h2>
-    <div class="card">
-        <h3>Coming Soon</h3>
-        <p>Educational emergency and intensive care protocols will be added here.</p>
-    </div>
-</section>
-
-<section class="container" id="investigations">
-    <h2 class="section-heading">🔬 Investigations</h2>
-    <div class="card">
-        <h3>Coming Soon</h3>
-        <p>Laboratory tests and diagnostic interpretation resources will be added here.</p>
-    </div>
-</section>
-
-<section class="container" id="normal-values">
-    <h2 class="section-heading">📊 Normal Values</h2>
-    <div class="card">
-        <h3>Coming Soon</h3>
-        <p>Clinical reference ranges and laboratory values will be added here.</p>
-    </div>
-</section>
-
-<p class="no-result" id="noResult">
-    No matching content found.
-</p>
-
-<section class="info-banner">
-    <h2>Learn Today. Be a Better Doctor Tomorrow.</h2>
-    <p>Explore, practice and improve your medical knowledge.</p>
-</section>
+</main>
 
 <footer>
-    <h2>Easy <span>Medical</span> Platform</h2>
-    <p>Internal Medicine Learning Center</p>
-    <p>Learn • Practice • Excel</p>
     <p>© 2026 Easy Medical Platform</p>
+    <p>Medical Learning Made Easier</p>
 </footer>
 
 <script>
-function toggleTheme() {
+function toggleDarkMode() {
     document.body.classList.toggle("dark");
-
-    document.querySelector(".theme-btn").textContent =
-        document.body.classList.contains("dark") ? "☀️" : "🌙";
 }
 
-function searchContent() {
-    const query = document.getElementById("searchInput")
-        .value.toLowerCase().trim();
-
-    const cards = document.querySelectorAll(
-        ".specialty-card, .resource-card"
-    );
-
-    let found = false;
+function searchCards() {
+    const input = document.getElementById("searchInput").value.toLowerCase();
+    const cards = document.querySelectorAll(".searchable");
 
     cards.forEach(card => {
-        const match = card.textContent.toLowerCase().includes(query);
-        card.style.display = match ? "" : "none";
-        if (match) found = true;
+        const text = card.innerText.toLowerCase();
+
+        if (text.includes(input)) {
+            card.classList.remove("hidden");
+        } else {
+            card.classList.add("hidden");
+        }
     });
-
-    document.getElementById("noResult").style.display =
-        found ? "none" : "block";
 }
-
-document.getElementById("searchInput")
-.addEventListener("keydown", function(event) {
-    if (event.key === "Enter") searchContent();
-});
 </script>
 
 </body>
