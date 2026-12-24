@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Internal Medicine | Easy Medical Platform</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  color: #183153;
+}
+
+header {
+  background: #12345a;
+  color: white;
+  padding: 25px 8%;
+}
+
+header h1 {
+  font-size: 28px;
+}
+
+header p {
+  margin-top: 8px;
+  color: #d5e5f5;
+}
+
+nav {
+  background: white;
+  padding: 15px 8%;
+  box-shadow: 0 2px 8px #00000010;
+}
+
+nav a {
+  color: #12345a;
+  text-decoration: none;
+  margin-right: 22px;
+  font-weight: bold;
+}
+
+.hero {
+  background: linear-gradient(120deg, #176b9b, #12345a);
+  color: white;
+  padding: 65px 8%;
+}
+
+.hero h2 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 17px;
+  line-height: 1.7;
+  max-width: 650px;
+}
+
+.container {
+  padding: 45px 8%;
+}
+
+.section-title {
+  margin-bottom: 25px;
+  font-size: 25px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  padding: 27px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px #0000000c;
+  border: 1px solid #e6edf5;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 22px #00000015;
+}
+
+.card .icon {
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  margin-bottom: 12px;
+  color: #176b9b;
+}
+
+.card p {
+  color: #64748b;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 18px;
+  color: #176b9b;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+footer {
+  background: #12345a;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 30px;
+}
+
+@media(max-width:600px) {
+  .hero h2 {
+    font-size: 28px;
+  }
+  nav a {
+    display: inline-block;
+    margin: 5px 10px 5px 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Easy Medical Platform</h1>
+  <p>Medical Education Made Simple</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="#lectures">Lectures</a>
+  <a href="#cases">Clinical Cases</a>
+  <a href="#mcqs">MCQ Bank</a>
+  <a href="#protocols">ER & ICU</a>
+</nav>
+
+<section class="hero">
+  <h2>Internal Medicine</h2>
+  <p>
+    Explore internal medicine through structured medical lectures,
+    clinical case discussions, examination questions, and practical
+    emergency protocols.
+  </p>
+</section>
+
+<main class="container">
+  <h2 class="section-title">Explore Internal Medicine</h2>
+
+  <div class="grid">
+
+    <div class="card" id="lectures">
+      <div class="icon">📚</div>
+      <h3>Medical Lectures</h3>
+      <p>Organized lectures covering major internal medicine topics.</p>
+      <a href="#">Explore Lectures →</a>
+    </div>
+
+    <div class="card" id="cases">
+      <div class="icon">🩺</div>
+      <h3>Clinical Cases</h3>
+      <p>Practice clinical reasoning through realistic patient cases.</p>
+      <a href="#">Explore Cases →</a>
+    </div>
+
+    <div class="card" id="mcqs">
+      <div class="icon">📝</div>
+      <h3>MCQ Bank</h3>
+      <p>Test your knowledge with examination-style questions.</p>
+      <a href="#">Start Questions →</a>
+    </div>
+
+    <div class="card" id="protocols">
+      <div class="icon">🚑</div>
+      <h3>ER & ICU Protocols</h3>
+      <p>Learn structured approaches to common emergency conditions.</p>
+      <a href="#">View Protocols →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">🔬</div>
+      <h3>Investigations</h3>
+      <p>Understand laboratory tests, imaging, and clinical interpretation.</p>
+      <a href="#">Explore Investigations →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">📖</div>
+      <h3>Medical Resources</h3>
+      <p>Access useful medical references and learning materials.</p>
+      <a href="#">View Resources →</a>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <p>© 2026 Easy Medical Platform | Medical Education</p>
+</footer>
+
+</body>
+</html>
