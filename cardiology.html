@@ -1,0 +1,340 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cardiology | Easy Medical Platform</title>
+
+<style>
+:root {
+    --primary: #0879d9;
+    --navy: #102b46;
+    --bg: #f4f8fc;
+    --card: #ffffff;
+    --text: #24364b;
+    --muted: #718096;
+    --border: #e3ebf3;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+    font-family: Arial, sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    transition:.3s;
+}
+
+body.dark {
+    --bg:#101b2a;
+    --card:#1b2a3c;
+    --text:#edf4fc;
+    --muted:#a9b8c9;
+    --border:#304156;
+    --navy:#dcecff;
+}
+
+header {
+    background:var(--card);
+    border-bottom:1px solid var(--border);
+    padding:18px 7%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.logo { color:var(--primary); font-size:21px; font-weight:bold; }
+
+nav { display:flex; gap:18px; align-items:center; }
+
+nav a {
+    color:var(--text);
+    text-decoration:none;
+    font-weight:bold;
+}
+
+button {
+    background:var(--primary);
+    color:white;
+    border:0;
+    border-radius:8px;
+    padding:10px 15px;
+    cursor:pointer;
+}
+
+.container { width:86%; max-width:1200px; margin:auto; }
+
+.hero {
+    background:linear-gradient(120deg,#0879d9,#102b46);
+    color:white;
+    padding:65px 8%;
+    border-radius:0 0 25px 25px;
+}
+
+.hero h1 { font-size:38px; margin-bottom:15px; }
+
+.hero p { max-width:700px; line-height:1.7; font-size:17px; }
+
+.search { margin-top:25px; max-width:600px; }
+
+.search input {
+    width:100%;
+    padding:15px;
+    border:0;
+    border-radius:10px;
+    font-size:16px;
+}
+
+section { padding:45px 0; }
+
+.section-title { margin-bottom:25px; }
+
+.section-title h2 {
+    color:var(--navy);
+    font-size:27px;
+    margin-bottom:8px;
+}
+
+.section-title p { color:var(--muted); line-height:1.6; }
+
+.grid {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.card {
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:14px;
+    padding:24px;
+    transition:.25s;
+}
+
+.card:hover {
+    transform:translateY(-5px);
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+    border-color:var(--primary);
+}
+
+.icon { font-size:32px; margin-bottom:15px; }
+
+.card h3 { color:var(--navy); margin-bottom:10px; font-size:19px; }
+
+.card p { color:var(--muted); line-height:1.6; font-size:14px; }
+
+.card a {
+    display:inline-block;
+    margin-top:18px;
+    color:var(--primary);
+    font-weight:bold;
+    text-decoration:none;
+}
+
+.highlight { border-left:4px solid var(--primary); }
+
+.note {
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:12px;
+    padding:22px;
+    line-height:1.7;
+}
+
+.hidden { display:none !important; }
+
+footer {
+    text-align:center;
+    padding:30px 15px;
+    background:#102b46;
+    color:white;
+    margin-top:30px;
+}
+
+@media(max-width:600px) {
+    .container { width:90%; }
+    .hero h1 { font-size:29px; }
+    nav { gap:12px; font-size:13px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Easy Medical Platform</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="internal-medicine.html">Internal Medicine</a>
+        <button onclick="toggleDarkMode()">🌙</button>
+    </nav>
+</header>
+
+<div class="hero">
+    <div class="container">
+        <h1>❤️ Cardiology</h1>
+        <p>
+            Explore cardiovascular medicine through structured lessons,
+            ECG interpretation, clinical cases, MCQs and emergency protocols.
+        </p>
+
+        <div class="search">
+            <input id="searchInput" type="text"
+            placeholder="Search Cardiology topics..."
+            onkeyup="searchCards()">
+        </div>
+    </div>
+</div>
+
+<main class="container">
+
+<section>
+    <div class="section-title">
+        <h2>Cardiology Learning Areas</h2>
+        <p>Explore the essential topics in cardiovascular medicine.</p>
+    </div>
+
+    <div class="grid">
+
+        <div class="card searchable">
+            <div class="icon">📚</div>
+            <h3>Cardiology Basics</h3>
+            <p>Cardiac anatomy, physiology, cardiac cycle and hemodynamics.</p>
+            <a href="#coming-soon">Explore Topics →</a>
+        </div>
+
+        <div class="card searchable">
+            <div class="icon">📈</div>
+            <h3>ECG Interpretation</h3>
+            <p>ECG approach, rhythm analysis, axis, intervals and abnormalities.</p>
+            <a href="#coming-soon">Explore ECG →</a>
+        </div>
+
+        <div class="card searchable">
+            <div class="icon">💓</div>
+            <h3>Ischemic Heart Disease</h3>
+            <p>Angina, acute coronary syndrome and myocardial infarction.</p>
+            <a href="#coming-soon">Explore Topics →</a>
+        </div>
+
+        <div class="card searchable">
+            <div class="icon">🫀</div>
+            <h3>Heart Failure</h3>
+            <p>Clinical assessment, diagnosis and evidence-based management.</p>
+            <a href="#coming-soon">Explore Topics →</a>
+        </div>
+
+        <div class="card searchable">
+            <div class="icon">⚡</div>
+            <h3>Arrhythmias</h3>
+            <p>AF, SVT, VT, bradycardia and cardiac conduction disorders.</p>
+            <a href="#coming-soon">Explore Topics →</a>
+        </div>
+
+        <div class="card searchable">
+            <div class="icon">🩺</div>
+            <h3>Hypertension</h3>
+            <p>Blood pressure assessment, secondary causes and treatment.</p>
+            <a href="#coming-soon">Explore Topics →</a>
+        </div>
+
+        <div class="card searchable">
+            <div class="icon">🔊</div>
+            <h3>Valvular Heart Disease</h3>
+            <p>Heart murmurs, valve stenosis, regurgitation and valve disorders.</p>
+            <a href="#coming-soon">Explore Topics →</a>
+        </div>
+
+        <div class="card searchable">
+            <div class="icon">🫁</div>
+            <h3>Cardiomyopathies</h3>
+            <p>Dilated, hypertrophic and restrictive cardiomyopathies.</p>
+            <a href="#coming-soon">Explore Topics →</a>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <div class="section-title">
+        <h2>Clinical Learning</h2>
+        <p>Apply your knowledge through practical medical learning.</p>
+    </div>
+
+    <div class="grid">
+
+        <div class="card highlight searchable">
+            <div class="icon">📋</div>
+            <h3>Clinical Cases</h3>
+            <p>Realistic clinical scenarios with history, examination, investigations and discussion.</p>
+            <a href="#coming-soon">Explore Cases →</a>
+        </div>
+
+        <div class="card highlight searchable">
+            <div class="icon">❓</div>
+            <h3>MCQ Bank</h3>
+            <p>Practice cardiology questions with answers and explanations.</p>
+            <a href="#coming-soon">Practice MCQs →</a>
+        </div>
+
+        <div class="card highlight searchable">
+            <div class="icon">🚑</div>
+            <h3>ER & ICU Protocols</h3>
+            <p>Educational approaches to cardiac emergencies and critical care.</p>
+            <a href="#coming-soon">View Protocols →</a>
+        </div>
+
+        <div class="card highlight searchable">
+            <div class="icon">🔬</div>
+            <h3>Investigations</h3>
+            <p>ECG, echocardiography, cardiac biomarkers and imaging.</p>
+            <a href="#coming-soon">Explore →</a>
+        </div>
+
+    </div>
+</section>
+
+<section id="coming-soon">
+    <div class="section-title">
+        <h2>Coming Soon</h2>
+    </div>
+
+    <div class="note">
+        <h3>Cardiology Content Library</h3>
+        <p>
+            Detailed medical lessons, interactive ECG cases,
+            clinical scenarios and MCQ explanations will be added here.
+        </p>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 Easy Medical Platform</p>
+    <p>Medical Learning Made Easier</p>
+</footer>
+
+<script>
+function toggleDarkMode() {
+    document.body.classList.toggle("dark");
+}
+
+function searchCards() {
+    const input = document.getElementById("searchInput").value.toLowerCase();
+    const cards = document.querySelectorAll(".searchable");
+
+    cards.forEach(card => {
+        card.classList.toggle(
+            "hidden",
+            !card.innerText.toLowerCase().includes(input)
+        );
+    });
+}
+</script>
+
+</body>
+</html>
